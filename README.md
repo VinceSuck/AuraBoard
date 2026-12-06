@@ -7,9 +7,8 @@ the finished board as a crisp PNG or JPEG.
 Built with Qt 6, QML and C++20. The application is a real, working desktop app —
 every control in the interface is wired to a feature.
 
-> **Project status:** 0.1.0 (initial release). The repository URL, release
-> tarball and screenshots are intentionally left as placeholders until the
-> project is published. See [Before publishing](#before-publishing).
+> **Project status:** 0.1.0 (initial release). Release tarballs and screenshots
+> are still pending; see [Before publishing](#before-publishing).
 
 ## Features
 
@@ -184,7 +183,7 @@ makepkg -si
 The following placeholders must be replaced when the project gets a public
 home. Nothing in the code pretends these values already exist:
 
-- `<YOUR_REPOSITORY_URL>` in this README and `packaging/arch/PKGBUILD`
+- The repository home is [https://github.com/VinceSuck/AuraBoard](https://github.com/VinceSuck/AuraBoard).
 - `<YOUR_RELEASE_TARBALL_URL>` and the `sha256sums` entry in the `PKGBUILD`
 - `<YOUR_NAME> <you@example.com>` as the `PKGBUILD` maintainer
 - Real screenshots in `screenshots/` (see the README there; the app has no
