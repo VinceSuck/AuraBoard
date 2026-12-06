@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Material Clock
+GenericName=Clock
+Comment=Alarms, world clocks, timers and stopwatch in a Material You design
+Exec=material-clock %U
+Icon=org.material.Clock
+Terminal=false
+Categories=Utility;Clock;
+Keywords=clock;alarm;timer;stopwatch;world;time;material;
+StartupNotify=true
+StartupWMClass=material-clock
+X-KDE-StartupNotify=true

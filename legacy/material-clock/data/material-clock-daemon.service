@@ -1,0 +1,17 @@
+[Unit]
+Description=Material Clock alarm daemon
+Documentation=man:material-clock(1)
+PartOf=graphical-session.target
+After=graphical-session.target
+ConditionEnvironment=WAYLAND_DISPLAY
+ConditionEnvironment=DISPLAY
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/material-clock --daemon
+Restart=on-failure
+RestartSec=3
+Slice=background.slice
+
+[Install]
+WantedBy=graphical-session.target

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="24" y1="16" x2="232" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2a2140"/>
+      <stop offset="0.55" stop-color="#17121f"/>
+      <stop offset="1" stop-color="#0d0a12"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(128 112) scale(104)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d0bcff" stop-opacity=".34"/>
+      <stop offset=".62" stop-color="#a98bff" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#a98bff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dial" x1="70" y1="62" x2="188" y2="198" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ede6ff"/>
+      <stop offset=".55" stop-color="#d0bcff"/>
+      <stop offset="1" stop-color="#a98bff"/>
+    </linearGradient>
+    <linearGradient id="hand" x1="128" y1="72" x2="128" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e6ddff"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#05030a" flood-opacity=".45"/>
+    </filter>
+    <clipPath id="tile">
+      <rect x="8" y="8" width="240" height="240" rx="58"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#tile)">
+    <rect x="8" y="8" width="240" height="240" fill="url(#bg)"/>
+    <rect x="8" y="8" width="240" height="240" fill="url(#glow)"/>
+    <!-- decorative expressive arcs -->
+    <circle cx="128" cy="126" r="92" fill="none" stroke="#d0bcff" stroke-opacity=".07" stroke-width="2"/>
+    <circle cx="128" cy="126" r="108" fill="none" stroke="#d0bcff" stroke-opacity=".05" stroke-width="1.5"/>
+    <path d="M52 211c22-14 41-20 76-20s54 6 76 20" fill="none" stroke="#d0bcff" stroke-opacity=".12" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- clock face -->
+  <circle cx="128" cy="126" r="68" fill="#1d1729" fill-opacity=".92" stroke="url(#dial)" stroke-width="7" filter="url(#shadow)"/>
+  <circle cx="128" cy="126" r="57" fill="none" stroke="#d0bcff" stroke-opacity=".16" stroke-width="1.5"/>
+
+  <!-- hour ticks -->
+  <g stroke="#d0bcff" stroke-linecap="round">
+    <path d="M128 70v8" stroke-width="5" stroke-opacity=".95"/>
+    <path d="M128 174v8" stroke-width="4" stroke-opacity=".42"/>
+    <path d="M72 126h8" stroke-width="4" stroke-opacity=".42"/>
+    <path d="M176 126h8" stroke-width="4" stroke-opacity=".42"/>
+    <path d="M88.4 86.4l5.7 5.7" stroke-width="3.5" stroke-opacity=".3"/>
+    <path d="M161.9 159.9l5.7 5.7" stroke-width="3.5" stroke-opacity=".3"/>
+    <path d="M88.4 165.6l5.7-5.7" stroke-width="3.5" stroke-opacity=".3"/>
+    <path d="M161.9 92.1l5.7-5.7" stroke-width="3.5" stroke-opacity=".3"/>
+  </g>
+
+  <!-- hour hand (10-ish) and minute hand (2-ish) -->
+  <g filter="url(#soft)" opacity=".45">
+    <path d="M128 126L94 104" stroke="#a98bff" stroke-width="13" stroke-linecap="round"/>
+    <path d="M128 126L166 92" stroke="#a98bff" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <path d="M128 126L96 105" stroke="url(#hand)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M128 126L162 93" stroke="url(#hand)" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- second hand -->
+  <path d="M128 142V82" stroke="#ffb4a9" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="128" cy="126" r="9" fill="#ffb4a9"/>
+  <circle cx="128" cy="126" r="4" fill="#1d1729"/>
+
+  <!-- tiny expressive sparkle -->
+  <path d="M188 66c1.5-6 3-7.5 9-9-6-1.5-7.5-3-9-9-1.5 6-3 7.5-9 9 6 1.5 7.5 3 9 9Z" fill="#d0bcff" fill-opacity=".9"/>
+
+  <rect x="8.75" y="8.75" width="238.5" height="238.5" rx="57.25" fill="none" stroke="#ffffff" stroke-opacity=".10" stroke-width="1.5"/>
+</svg>

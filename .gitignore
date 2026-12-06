@@ -1,0 +1,24 @@
+# Build output
+build/
+build-*/
+pkg/
+*.pkg.tar.zst
+*.pkg.tar.xz
+*.tar.gz
+
+# Local packaging artefacts
+packaging/arch/src/
+packaging/arch/pkg/
+
+# Editor / tooling state
+.cache/
+.idea/
+.vscode/
+.direnv/
+CMakeUserPresets.json
+compile_commands.json
+*.user
+
+# Local boards and exports created while testing
+tests/data/*.auraboard
+tests/data/*.assets/

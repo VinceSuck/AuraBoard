@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=AuraBoard
+GenericName=Moodboard
+Comment=Collect images and notes on an infinite visual canvas
+Exec=auraboard %F
+TryExec=auraboard
+Icon=org.auraboard.AuraBoard
+Terminal=false
+Categories=Graphics;2DGraphics;
+MimeType=application/x-auraboard;
+Keywords=collage;canvas;design;inspiration;notes;images;
+StartupNotify=true
+StartupWMClass=auraboard

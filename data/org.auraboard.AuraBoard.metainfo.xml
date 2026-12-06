@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.auraboard.AuraBoard</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <name>AuraBoard</name>
+  <summary>Collect images and notes on an infinite visual canvas</summary>
+
+  <developer id="org.auraboard">
+    <name>AuraBoard contributors</name>
+  </developer>
+
+  <description>
+    <p>
+      AuraBoard is a moodboard and visual workspace for Linux. Pin reference
+      images and sticky notes to an infinite canvas, arrange them freely, and
+      export the finished board as a high-resolution PNG or JPEG.
+    </p>
+    <p>Features include:</p>
+    <ul>
+      <li>Cursor-anchored zoom, panning, fit-to-view and marquee selection</li>
+      <li>Drag, resize, rotate, align and layer images and notes</li>
+      <li>PNG, JPEG, WebP and SVG image import by drag and drop or file picker</li>
+      <li>Editable sticky notes with colours, fonts and alignment</li>
+      <li>Undo/redo, alignment guides and optional grid snapping</li>
+      <li>Versioned project files with portable, relative asset folders</li>
+      <li>Light, dark and system themes</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">org.auraboard.AuraBoard.desktop</launchable>
+  <provides>
+    <binary>auraboard</binary>
+  </provides>
+
+  <categories>
+    <category>Graphics</category>
+    <category>2DGraphics</category>
+  </categories>
+
+  <keywords>
+    <keyword>moodboard</keyword>
+    <keyword>collage</keyword>
+    <keyword>inspiration</keyword>
+    <keyword>design</keyword>
+    <keyword>notes</keyword>
+  </keywords>
+
+  <content_rating type="oars-1.1"/>
+
+  <releases>
+    <release version="0.1.0" date="2026-12-06">
+      <description>
+        <p>Initial release.</p>
+      </description>
+    </release>
+  </releases>
+</component>
