@@ -37,11 +37,22 @@ These are explicitly called out in `README.md` (“Before publishing”) and `pa
 
 ## Build, tests, CI quality
 - [ ] Ensure builds are clean with warnings as configured (`-Wall -Wextra -Wpedantic` on GCC/Clang targets) in Debug and Release.
-- [ ] Run full test suite locally and record results in PR/notes when changing core logic:
-  - [ ] `ctest --preset linux-debug --output-on-failure`
-  - [ ] Also consider running `tst_ui` focus areas after QML changes
+- [x] Run full test suite locally and record results in PR/notes when changing core logic:
+  - [x] `ctest --preset linux-debug --output-on-failure` (green: 22 core + 8 UI tests pass)
+  - [x] `tst_ui` focus areas after QML changes: note edit, selection/delete/undo, resize+rotate
+        geometry, dirty-new-board prompt, project round trip + export, theme switching (all passing)
 - [ ] Consider adding CI (GitHub Actions or similar) to build + run tests (headless `QT_QPA_PLATFORM=offscreen`) on Linux; not present in repo today—add if desired.
 - [ ] Verify Qt version assumptions (README says Qt 6.5+; `CMakeLists.txt` uses `find_package(Qt6 6.5 ...)` and `qt_standard_project_setup(REQUIRES 6.5)`). Keep docs/CMake aligned.
+
+## Session notes (2026-12-06)
+- Fixed broken `tst_ui` build: implemented the missing `UiTest::resizeAndRotateFromCanvas`
+  slot body (live geometry set + undo commit + undo/redo assertions).
+- Made `UiTest::dirtyPromptCancelsNewBoard` self-contained (it relied on leftover board
+  state from prior slots) and `UiTest::projectRoundTripAndExport` start from a clean board.
+- Full suite green on both Debug and Release presets (`ctest --preset linux-debug` plus
+  `./build/linux-release/tst_auraboard` and `./build/linux-release/tst_ui` under
+  `QT_QPA_PLATFORM=offscreen`).
+- Created GitHub repository `VinceSuck/AuraBoard` (public) and pushed; remote `origin` set.
 
 ## Documentation hygiene
 - [ ] Keep `README.md` feature list, shortcuts, and limitations accurate as features change.
